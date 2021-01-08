@@ -30,7 +30,7 @@ First, open RStudio or RStudio Cloud. Then:
 
 1. Go to the **Session** menu, and select **Set Working Directory**. 
 
-2. Navigate to whatever folder you'll be using for this class. (You might want to use something like /yourusername/Bard/PSY 203/labs -- but anything is fine so long as you know where it is.) 
+2. Navigate to whatever folder you'll be using for this class. (You might want to use something like /yourusername/psychRstats/labs -- but anything is fine so long as you know where it is.) 
 
 You might want to save the code that prints to the Console for use later---or permanently set your working directory (see below). 
 
@@ -44,10 +44,10 @@ You might want to save the code that prints to the Console for use later---or pe
 
 ### Through code
 
-1. In the Console, use the `setwd()` command, with the directory in quotation marks. For example, if your intention is to use a folder like something like /yourusername/Bard/PSY 203/labs, you might run the following code: 
+1. In the Console, use the `setwd()` command, with the directory in quotation marks. For example, if your intention is to use a folder like something like /yourusername/psychRstats/labs, you might run the following code: 
 
 ```
-setwd("~/Bard/PSY 203/labs")
+setwd("~/psychRstats/labs")
 ```
 
 The "~" tells R that it's your user directory. 
