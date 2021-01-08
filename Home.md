@@ -8,3 +8,4 @@ This wiki provides information for common errors and questions you may get as yo
 * Are you trying to [[export a knitted file from RStudio.Cloud|Exporting in Rstudio.Cloud]]?
 * What are some [[common mistakes and errors]] that you might make in R programming?
 * How do I [[create a code chunk]] in an R Markdown file?
+* Can I [[run a tutorial and exercise simultaneously]]?
