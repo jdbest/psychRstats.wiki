@@ -100,7 +100,7 @@ Error: Problem with `filter()` input `..1`.
 x Input `..1` must be a logical vector, not a double.
 ```
 
-You need to use a **logical** statement inside `filter()`. Review in [Lab 2](../blob/master/01-lab-instructions.md).
+You need to use a **logical** statement inside `filter()`. Review in Lab 2.
 
 ```
 non-numeric argument to a binary operator
